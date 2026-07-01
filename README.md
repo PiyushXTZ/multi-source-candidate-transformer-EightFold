@@ -18,6 +18,25 @@ A scalable TypeScript monorepo pipeline that ingests candidate profiles from mul
 
 The transformation pipeline executes in 6 stateless phases:
 
+```mermaid
+graph TD
+    A[Recruiter CSV] -->|csvAdapter| D[RawRecord Array]
+    B[ATS JSON] -->|atsJsonAdapter| D
+    C[GitHub REST API] -->|githubAdapter| D
+    
+    D --> E[Identity Resolution Engine]
+    E -->|1. Email Match Index| F[Union-Find Groups]
+    E -->|2. Last-Name Bucket Levenshtein| F
+    
+    F --> G[Merge Engine]
+    G -->|TrustMatrix Weights| H[Canonical Golden Records]
+    G -->|Confidence & Provenance Sourcing| H
+    
+    H --> I[Configurable Projection Layer]
+    I -->|Paths, Arrays, Normalizations| J[Projected Candidates]
+    I -->|Schema Validator| J
+```
+
 ```text
 [Ingest] ➔ [Match & Cluster] ➔ [Merge & Standardize] ➔ [Score Confidence] ➔ [Project Output] ➔ [Validate]
 ```
