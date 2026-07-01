@@ -1,0 +1,11 @@
+{
+  "name": "eightfold-candidate-transformer",
+  "private": true,
+  "workspaces": ["packages/core", "server", "web"],
+  "scripts": {
+    "build:core": "npm run build -w packages/core",
+    "dev:server": "npm run dev -w server",
+    "dev:web": "npm run dev -w web",
+    "test": "npm run test -w packages/core"
+  }
+}

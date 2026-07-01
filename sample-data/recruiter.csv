@@ -1,0 +1,8 @@
+name,email,phone,company,title,location
+Piyush Raj,piyush@example.com,+1234567890,Google,Software Engineer,San Francisco
+Alice Smith,alice.smith@example.com,+1987654321,Meta,Product Manager,New York
+Piyush Nishad Raj,piyush@example.com,+1234567890,Google,Senior Software Engineer,SF
+Bob Johnson,bob@example.com,+1122334455,Apple,Developer,Seattle
+Bob J,bob@example.com,,Apple,Developer,Seattle
+Alice S.,,,Meta,PM,NY
+John Doe,john.doe@example.com,,Microsoft,Architect,Redmond

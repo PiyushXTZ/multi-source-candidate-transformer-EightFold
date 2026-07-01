@@ -1,0 +1,31 @@
+{
+  "candidates": [
+    {
+      "candidate_ref": "ats_01",
+      "full_name": "Piyush N. Raj",
+      "email": "piyush@example.com",
+      "employer": "Alphabet",
+      "position": "Staff Engineer",
+      "yrs_exp": 5,
+      "tagged_skills": ["TypeScript", "Node.js", "React"]
+    },
+    {
+      "candidate_ref": "ats_02",
+      "full_name": "Alice Smith",
+      "email": "alice.smith@example.com",
+      "employer": "Meta Inc",
+      "position": "Technical PM",
+      "yrs_exp": 8,
+      "tagged_skills": ["React", "Vue"]
+    },
+    {
+      "candidate_ref": "ats_03",
+      "full_name": "Charlie Brown",
+      "email": "charlie@example.com",
+      "employer": "Netflix",
+      "position": "UI Dev",
+      "yrs_exp": 3,
+      "tagged_skills": ["Vue", "CSS"]
+    }
+  ]
+}
